@@ -590,6 +590,45 @@ footer{padding-bottom:110px}
 body{padding-bottom:86px}}
 @media(prefers-reduced-motion:reduce){.page-hero .orb{animation:none}.explore-card{transition:none}.explore-card:hover{transform:none}}
 </style>
+
+<style id="rd-conversion-3d-23dec">
+/* Conversion + full-page 3D layer */
+body{perspective:1400px}
+.rd-scene{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;transform-style:preserve-3d}
+.rd-orb{position:absolute;border-radius:50%;filter:blur(2px);opacity:.5;transform:translate3d(calc(var(--mx,0)*18px),calc(var(--my,0)*14px),0)}
+.rd-orb.a{width:340px;height:340px;left:-130px;top:12%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.9),rgba(20,184,166,.34) 38%,transparent 72%)}
+.rd-orb.b{width:420px;height:420px;right:-180px;top:38%;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.85),rgba(245,158,11,.30) 40%,transparent 72%)}
+.rd-orb.c{width:260px;height:260px;left:42%;bottom:-130px;background:radial-gradient(circle at 32% 28%,rgba(255,255,255,.8),rgba(59,130,246,.25) 42%,transparent 72%)}
+.rd-grid3d{position:absolute;left:-20%;right:-20%;bottom:-24%;height:52%;background-image:linear-gradient(rgba(15,118,110,.16) 1px,transparent 1px),linear-gradient(90deg,rgba(15,118,110,.16) 1px,transparent 1px);background-size:54px 54px;transform:rotateX(64deg) translateY(calc(var(--my,0)*10px));transform-origin:bottom;mask-image:linear-gradient(to top,black,transparent 82%);opacity:.55}
+main,header,footer,.topbar,.rd-usa{position:relative;z-index:1}
+.rd-tilt3d{transform-style:preserve-3d;will-change:transform;transition:transform .28s ease,box-shadow .28s ease}
+.rd-tilt3d>*{transform:translateZ(1px)}
+.rd-depth{box-shadow:0 2px 0 rgba(255,255,255,.55) inset,0 24px 48px rgba(15,45,40,.16),0 8px 18px rgba(15,45,40,.10)!important}
+.rd-convert{padding:clamp(34px,6vw,72px) 0}
+.rd-convert-box{position:relative;overflow:hidden;border-radius:34px;padding:clamp(26px,5vw,52px);color:#fff;background:linear-gradient(135deg,#063f35,#0c6b58 52%,#0b3b5e);box-shadow:0 34px 70px rgba(6,63,53,.30),0 8px 20px rgba(6,63,53,.18);transform-style:preserve-3d}
+.rd-convert-box:before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-150px;top:-210px;background:radial-gradient(circle,rgba(255,255,255,.34),transparent 68%)}
+.rd-convert-box>*{position:relative;z-index:1}
+.rd-convert .kicker2{display:inline-flex;padding:7px 13px;border:1px solid rgba(255,255,255,.35);border-radius:999px;font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;background:rgba(255,255,255,.12)}
+.rd-convert h2{font-size:clamp(32px,5.4vw,58px);line-height:1.02;margin:16px 0 12px;max-width:13em}
+.rd-convert .lead{font-size:clamp(16px,2vw,19px);color:rgba(255,255,255,.88);max-width:46em}
+.rd-proof{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}
+.rd-proof article{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);border-radius:22px;padding:20px;backdrop-filter:blur(10px);transform:translateZ(28px)}
+.rd-proof b{display:block;font-size:19px;margin-bottom:6px}.rd-proof p{color:rgba(255,255,255,.84);font-size:15px}
+.rd-types{display:flex;flex-wrap:wrap;gap:9px;margin:20px 0 26px}
+.rd-types a{color:#fff;text-decoration:none;font-weight:800;border:1px solid rgba(255,255,255,.34);background:rgba(255,255,255,.10);padding:10px 14px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.rd-types a:hover{background:#fff;color:#084c3f}
+.rd-convert-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.rd-main-cta{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:15px 26px;border-radius:16px;background:#f59e0b;color:#201203!important;text-decoration:none;font-weight:900;font-size:17px;box-shadow:0 16px 30px rgba(0,0,0,.24),0 3px 0 #b45309}
+.rd-second-cta{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:15px 24px;border-radius:16px;border:2px solid rgba(255,255,255,.55);color:#fff!important;text-decoration:none;font-weight:850}
+.rd-honest{margin-top:16px;color:rgba(255,255,255,.78);font-size:14px}
+.rd-sticky-cta{position:fixed;left:16px;bottom:92px;z-index:80;display:flex;gap:10px;align-items:center;background:rgba(6,63,53,.94);color:#fff;text-decoration:none;font-weight:900;padding:12px 16px;border-radius:999px;box-shadow:0 18px 36px rgba(6,63,53,.34);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(10px)}
+.rd-sticky-cta small{display:block;font-weight:650;color:rgba(255,255,255,.78);font-size:11px;line-height:1.1}
+.rd-sample-cta{display:inline-flex;margin:10px 0 0 10px;padding:10px 14px;border-radius:999px;background:#f59e0b;color:#201203!important;text-decoration:none;font-weight:900;box-shadow:0 10px 22px rgba(180,83,9,.24)}
+.rd-next{background:var(--teal-tint,#e2f0ec);border:1px solid var(--line,#ddd);border-radius:22px;padding:20px;margin:0 0 18px}
+.rd-next ol{margin:10px 0 0;padding-left:22px}.rd-next li{margin:6px 0}
+@media(max-width:760px){.rd-proof{grid-template-columns:1fr}.rd-convert-actions a{width:100%}.rd-sticky-cta{left:12px;bottom:82px;padding:10px 13px;font-size:14px}.rd-sticky-cta small{display:none}.rd-grid3d{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.rd-orb,.rd-grid3d{transform:none}.rd-tilt3d{transition:none}}
+</style>
 </head>
 <body>
 <header class="topbar"><div class="wrap topbar-in">
@@ -598,7 +637,7 @@ body{padding-bottom:86px}}
 <main id="top">
 <div class="page-hero"><span class="orb o1"></span><span class="orb o2"></span><span class="orb o3"></span>
 <div class="wrap"><span class="kicker">Process</span><h1>Draft first. Pay only if you love it.</h1><p>Simple and safe: you see the finished draft before any money changes hands.</p>
-<div class="cta-row"><a class="btn btn-primary" href="process.html">See the 4 steps</a>
+<div class="cta-row"><a class="btn btn-primary" href="contact.html">Start step 1</a>
 <a class="btn btn-ghost" href="contact.html">Share your budget</a></div></div></div><!-- HOW IT WORKS -->
       <section id="how">
         <div class="wrap">
@@ -669,7 +708,28 @@ body{padding-bottom:86px}}
       <div class="wrap"><div class="next-strip"><h2>Want a draft for your shop first?</h2>
 <a class="btn btn-primary" href="contact.html">Tell me your budget →</a></div></div>
 </main>
-<footer>
+<!--RD-CONVERT-23DEC--><section class="rd-convert" aria-label="Start your website project"><div class="wrap"><div class="rd-convert-box rd-tilt3d">
+<span class="kicker2">Draft first · Budget first</span>
+<h2>See your website before you decide.</h2>
+<p class="lead">Open the live samples, choose the style closest to your business, then share your budget. I will reply with a clear quote and a draft plan before work starts.</p>
+<div class="rd-proof">
+<article><b>6 live samples to judge</b><p>Salon, restaurant, dental, gym, pharmacy and bridal demos you can open on your phone. They are clearly labelled samples, not fake client stories.</p></article>
+<article><b>Draft before payment</b><p>Your draft uses your business name, services, photos and colours. Review the live link and ask for changes before you decide.</p></article>
+<article><b>Quote before work</b><p>No fixed price is hidden on this page. Share your budget first and the quote is agreed clearly before I start.</p></article>
+</div>
+<p><b>What kind of business do you run?</b></p>
+<div class="rd-types">
+<a href="contact.html?type=Salon%20%2F%20Beauty&amp;style=salon">Salon</a>
+<a href="contact.html?type=Restaurant%20%2F%20Caf%C3%A9&amp;style=restaurant">Restaurant</a>
+<a href="contact.html?type=Clinic%20%2F%20Healthcare&amp;style=dental">Clinic</a>
+<a href="contact.html?type=Gym%20%2F%20Fitness&amp;style=gym">Gym</a>
+<a href="contact.html?type=Pharmacy&amp;style=pharmacy">Pharmacy</a>
+<a href="contact.html?type=Bridal%20%2F%20Boutique&amp;style=bridal">Bridal</a>
+<a href="contact.html?type=Other%20local%20business">Other business</a>
+</div>
+<div class="rd-convert-actions"><a class="rd-main-cta" href="contact.html">Share my budget →</a><a class="rd-second-cta" href="samples.html">Open live samples</a></div>
+<p class="rd-honest">Honest proof only: working demos, a draft you can inspect, and terms agreed before work. No invented testimonials and no surprise price.</p>
+</div></div></section><footer>
       <div class="wrap">
         <p><strong>Ranvir Digital</strong> — websites &amp; Google profiles for local businesses.</p>
         <p style="margin-top:6px">Sample sites shown are design demonstrations. Quote agreed upfront after you share your budget. <a href="mailto:jbree825@gmail.com">jbree825@gmail.com</a> · <a href="https://www.instagram.com/ranvirdigital.in" target="_blank" rel="noopener">@ranvirdigital.in</a></p>
@@ -1044,5 +1104,30 @@ body{padding-bottom:86px}}
         }
       })();
     </script>
-</body>
+
+<script id="rd-conversion-3d-js-23dec">
+(function(){
+ var scene=document.createElement('div');scene.className='rd-scene';scene.setAttribute('aria-hidden','true');
+ scene.innerHTML='<span class="rd-orb a"></span><span class="rd-orb b"></span><span class="rd-orb c"></span><span class="rd-grid3d"></span>';
+ document.body.prepend(scene);
+ var fine=window.matchMedia&&matchMedia('(pointer:fine)').matches;
+ var reduced=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ if(fine&&!reduced){
+  addEventListener('pointermove',function(e){document.documentElement.style.setProperty('--mx',(e.clientX/innerWidth-.5).toFixed(3));document.documentElement.style.setProperty('--my',(e.clientY/innerHeight-.5).toFixed(3));},{passive:true});
+  var els=document.querySelectorAll('.card,.feat,.price-card,.step,.faq-item,.about-box,.demo-box,.budget-box,.contact-box,.sample-card,.template-card,.explore-card,.rd-proof article,.rd-card,section article');
+  els.forEach(function(el){el.classList.add('rd-tilt3d','rd-depth');
+   el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;el.style.transform='perspective(900px) rotateX('+(-y*7)+'deg) rotateY('+(x*9)+'deg) translateY(-4px)';});
+   el.addEventListener('pointerleave',function(){el.style.transform='';});
+  });
+ }
+ // Contact prefill from sample/type links
+ var form=document.getElementById('budgetForm');
+ if(form){var q=new URLSearchParams(location.search),type=q.get('type'),style=q.get('style');
+  if(type){var sel=form.querySelector('[name=type]');if(sel){for(var i=0;i<sel.options.length;i++){if(sel.options[i].text===type){sel.selectedIndex=i;break;}}}}
+  if(style){var notes=form.querySelector('[name=notes]');if(notes&&!notes.value)notes.value='I liked the '+style+' sample. Please make a draft in that style for my business.';}
+  if(type||style){var h=document.querySelector('#budget h2');if(h)h.textContent='Start your draft in about 60 seconds';}
+ }
+})();
+</script>
+<a class="rd-sticky-cta" href="contact.html"><span>Start my draft<small>Draft first · share your budget</small></span><span aria-hidden="true">→</span></a></body>
 </html>
