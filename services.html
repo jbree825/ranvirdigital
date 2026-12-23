@@ -41,6 +41,89 @@ footer{padding:46px 0 110px;color:#cbd5e1}.foot{display:flex;justify-content:spa
 @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:44px}.stage{min-height:390px}.shot.main{height:290px}.grid,.grid2,.steps{grid-template-columns:1fr}.proof{grid-template-columns:repeat(2,1fr)}.nav{display:none}.bottomnav{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:8px;right:8px;bottom:8px;z-index:80;background:rgba(8,12,35,.92);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.2);border-radius:19px;padding:8px 2px}.bottomnav a{text-align:center;font-size:.72rem;font-weight:800;padding:7px 1px;border-radius:12px}.bottomnav a.on{background:linear-gradient(90deg,#f97316,#ec4899)}.sticky{display:none}.banner{padding:28px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 :focus-visible{outline:3px solid #fbbf24;outline-offset:3px}
+/* Responsive auto-fit: PC, tablet, phone */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{min-width:0}img,video{max-width:100%;height:auto}.shot img,.card .media img{height:100%}
+.hero>*,.grid>*,.grid2>*,.steps>*,.proof>*{min-width:0}
+@media(min-width:1400px){.wrap,.top{width:min(1240px,92%)}}
+@media(max-width:1100px){.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.hero{gap:30px}h1{font-size:clamp(2.4rem,5.4vw,4rem)}.nav a{padding:8px 9px;font-size:.9rem}}
+@media(max-width:900px){
+body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+.wrap{width:min(680px,92%)}
+.top{top:8px;margin-top:8px;width:calc(100% - 16px);padding:8px 10px;border-radius:18px;gap:8px}
+.logo{white-space:nowrap;font-size:.98rem;gap:8px}.cube{width:36px;height:36px;border-radius:11px;flex:none}
+.top .btn.small{white-space:nowrap;padding:10px 14px;font-size:.9rem}
+.hero{display:flex;flex-direction:column;gap:0;padding:26px 0 34px}
+.hero>div:first-child{display:contents}
+.hero .kicker{order:1;align-self:flex-start;font-size:.8rem;padding:7px 11px}
+.hero h1{order:2;font-size:clamp(2.05rem,9.5vw,2.75rem);line-height:1.02;margin:14px 0 12px}
+.hero .lead{order:3;font-size:1rem;line-height:1.55;margin:0}
+.hero .cta{order:4;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px;width:100%}
+.hero .cta .btn{padding:13px 10px;font-size:.94rem;line-height:1.2;text-align:center}
+.hero .stage{order:5;width:100%;min-height:300px;margin-top:22px}
+.hero .proof{order:6;width:100%;margin-top:16px;gap:9px}
+.proof div{padding:12px 13px;border-radius:15px}.proof b{font-size:1.05rem}.proof span{font-size:.82rem;line-height:1.35;display:block}
+.shot.main{width:76%;height:218px;left:7%;top:34px}.shot.s2{width:44%;height:146px}.shot.s3{width:42%;height:140px}
+.chip{padding:8px 11px;font-size:.82rem}.chip.c1{bottom:42px}.chip.c2{top:2px}
+section{padding:38px 0}.sec-head{margin-bottom:20px}h2{font-size:clamp(1.75rem,7.5vw,2.35rem)}
+.grid,.grid2,.steps{gap:15px}.card{border-radius:21px}.card .media{height:196px}.card .body{padding:18px}.card h3{font-size:1.18rem}.card p{font-size:.96rem;line-height:1.55}
+.banner{padding:24px 20px;border-radius:24px;gap:16px}.banner .btn{width:100%}
+.panel{padding:20px;border-radius:22px}details{padding:16px}.menurow{flex-wrap:wrap;gap:6px 14px}
+input,select,textarea{font-size:16px;padding:13px}
+.samplebar{font-size:.82rem;line-height:1.45;padding:8px 12px;gap:4px 12px}
+.bottomnav{left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));padding:6px 3px}
+.bottomnav a{display:flex;align-items:center;justify-content:center;min-height:44px;font-size:.7rem;padding:6px 1px}
+footer{padding:34px 0 24px}.sticky{display:none}
+}
+@media(max-width:430px){
+.wrap{width:calc(100% - 28px)}
+.hero h1{font-size:clamp(1.95rem,9.8vw,2.35rem)}
+.hero .stage{min-height:282px}.shot.main{height:202px}
+.card .media{height:184px}
+}
+@media(max-width:380px){
+.logo{font-size:.88rem}.cube{width:33px;height:33px}.top .btn.small{font-size:.82rem;padding:9px 11px}
+.hero .cta .btn{font-size:.87rem;padding:12px 7px}
+.kicker{font-size:.74rem!important}
+.bottomnav a{font-size:.65rem}
+.proof{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:900px) and (orientation:landscape) and (max-height:520px){
+.hero{padding-top:18px}.hero .stage{min-height:260px}.shot.main{height:190px}
+}
+/* Advanced 3D layer */
+.stage{transform-style:preserve-3d}
+.shot{transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+@media(hover:hover) and (pointer:fine){
+.stage:hover .shot.main{transform:rotateY(-7deg) rotateX(2deg) rotateZ(-1deg) translateZ(34px)}
+.stage:hover .shot.s2{transform:rotateY(9deg) rotateZ(2deg) translateZ(18px)}
+.stage:hover .shot.s3{transform:rotateY(-5deg) rotateZ(1deg) translateZ(46px)}
+.proof div,.step,.check li,details{transition:transform .3s,box-shadow .3s}
+.proof div:hover,.step:hover{transform:translateY(-5px) rotateX(3deg);box-shadow:0 22px 42px rgba(0,0,0,.35)}
+.card .icon{transform:translateZ(38px)}
+.btn:active{transform:translateY(1px) scale(.99)}
+}
+html.js-reveal .reveal{opacity:0;transform:translateY(26px) rotateX(4deg);transition:opacity .65s ease,transform .65s cubic-bezier(.2,.8,.2,1)}
+html.js-reveal .reveal.in{opacity:1;transform:none}
+@media(max-width:900px){
+.shot.main{transform:rotateY(-8deg) rotateX(2deg) rotateZ(-1deg)}
+.shot.s2{transform:rotateY(9deg) rotateZ(2deg)}
+.shot.s3{transform:rotateY(-6deg) rotateZ(1deg)}
+html.js-reveal .reveal{transform:translateY(16px)}
+}
+@media(prefers-reduced-motion:reduce){html.js-reveal .reveal{opacity:1;transform:none}}
+/* grid breakpoint fix */@media(max-width:900px){.grid,.grid2,.steps{grid-template-columns:repeat(2,1fr)}}@media(max-width:640px){.grid,.grid2,.steps{grid-template-columns:1fr!important}}
+/* Phone polish urgent */
+@media(max-width:640px){
+.hero{padding-top:20px}.hero h1{font-size:clamp(1.85rem,8.8vw,2.2rem)}
+.hero .lead{font-size:.97rem}
+.hero .stage{min-height:248px;margin-top:18px}
+.shot.main{width:100%;height:232px;left:0;top:8px;transform:rotateY(-4deg) rotateX(1deg)}
+.shot.s2,.shot.s3,.orbit{display:none}
+.chip.c2{left:10px;top:18px}.chip.c1{right:10px;bottom:20px}
+.hero .proof{margin-top:12px}
+.samplebar{font-size:.78rem}
+}
 </style></head><body>
 <header class="top"><a class="logo" href="index.html"><span class="cube">RD</span>Ranvir Digital</a><nav class="nav"><a class="" href="index.html">Home</a><a class="" href="samples.html">Samples</a><a class="on" href="services.html">Services</a><a class="" href="process.html">Process</a><a class="" href="about.html">About</a><a class="" href="contact.html">Contact</a></nav><a class="btn small" href="contact.html">Get my draft</a></header>
 <main class="wrap"><div class="hero"><div><span class="kicker">Services</span><h1>Everything your shop needs <span class="grad">to get chosen online.</span></h1><p class="lead">One person builds it all, so nothing gets lost between a designer, a writer and a developer. Tell me your budget and I will shape the scope to fit it honestly.</p>
@@ -57,4 +140,13 @@ document.querySelectorAll('.tilt').forEach(c=>{c.addEventListener('pointermove',
 
 const ans={price:'Sample answer: haircut from $35, color from $80. On your site, I answer with your real price list.',time:'Sample answer: we are open Tue to Sat, 9 AM to 7 PM. Your timings go here.',book:'Tap the Book button or message us. Your booking link or WhatsApp goes here.',start:'Tell Ranvir your business and budget on the contact page. You get a quote and draft plan first.'};
 document.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{const c=document.getElementById('chat');c.insertAdjacentHTML('beforeend','<div class="bubble me">'+b.textContent+'</div><div class="bubble bot">'+ans[b.dataset.q]+'</div>')});
-</script></body></html>
+</script><script>
+(function(){if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;document.documentElement.classList.add('js-reveal');
+var els=document.querySelectorAll('section .card,section .step,section .panel,.banner,.sec-head');
+els.forEach(function(e){e.classList.add('reveal')});
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.08});els.forEach(function(e){io.observe(e)})}
+else els.forEach(function(e){e.classList.add('in')});
+setTimeout(function(){els.forEach(function(e){e.classList.add('in')})},3500);
+})();
+</script>
+</body></html>
